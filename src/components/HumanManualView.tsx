@@ -70,8 +70,8 @@ const SECTIONS = [
     id: 'hm-context',
     title: '🌏 Personal Context',
     content: [
-      'Age 32, based in Sydney. Has lived and worked across Jakarta, Dubai, Canada, and Singapore.',
-      'Career thread: Dolby Labs → Cambrian Group → Bukalapak (70M users, $5B) → Prodago (Gartner Cool Vendor) → Bridge AI Knowledge (CEO). The through-line: AI quality, evaluation, and trust.',
+      'Age 32, based in Fremont, CA (Bay Area). Has lived and worked across Sydney, Jakarta, Dubai, Canada, and Singapore.',
+      'Career thread: Dolby Labs → Cambrian Group → Bukalapak (70M users, $5B) → Prodago (Gartner Cool Vendor) → Bridge AI Knowledge (CEO) → Tesla (Senior AI Systems Manager, Supply Chain). The through-line: AI quality, evaluation, and trust.',
       'Active interests: AI agents & governance, PKM / Second Brain systems, SaaS product development, personal branding.',
       'Languages: English (primary), Indonesian (cultural and business fluency).',
     ],

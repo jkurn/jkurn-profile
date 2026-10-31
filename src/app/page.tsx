@@ -27,7 +27,7 @@ const CHARACTER = {
   badge: 'Responsible AI Leader',
   level: 32,
   xp: { current: 9800000, next: 12000000 },
-  bio: 'AI strategist and builder. Turns complex problems into systems, frameworks, and shipped products. Based in Sydney — six countries called home.',
+  bio: 'AI strategist and builder. Turns complex problems into systems, frameworks, and shipped products. Based in Fremont, CA (Bay Area) — six countries called home.',
 };
 
 // ─── RADAR ATTRIBUTES (6-axis) ──────────────────────────────────
@@ -280,7 +280,7 @@ const ACHIEVEMENTS: AchievementCategory[] = [
     color: '#f59e0b',
     items: [
       'Published AI strategy content on Medium and Substack reaching thousands of readers',
-      'Active consulting engagements with enterprise clients on AI implementation',
+      'Led consulting engagements with enterprise clients on AI implementation',
       'Developed repeatable frameworks for AI readiness assessment and governance setup',
     ],
   },

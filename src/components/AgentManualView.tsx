@@ -41,8 +41,8 @@ export default function AgentManualView() {
 ## Identity
 
 name: Jonathan Kurniawan
-role: CEO & Head of AI Platform Engineering, Bridge AI Knowledge
-location: Sydney, Australia (works across Sydney, Jakarta, Dubai, Canada)
+role: Senior AI Systems Manager, Supply Chain at Tesla
+location: Fremont, CA (Bay Area)
 expertise: Enterprise AI platforms, agentic systems, AI governance, ML observability, RAG systems
 stage: Executive — targeting AI leadership roles
 type: ENTP — pattern-recognizer, systems thinker, novelty-driven
@@ -67,7 +67,9 @@ education: Computer Science + MBA (4.0 GPA)
   Gartner Cool Vendor in AI Governance. 15 enterprise customers. ISO 42001, EU AI Act depth.
 
 - **Bridge AI Knowledge** — CEO
-  $2M+ ARR. Enterprise RAG and agent systems. Production AI agents across Canada, MENA, Indonesia.
+  Built enterprise RAG and agent systems to $2M+ ARR. Production AI agents across Canada, MENA, Indonesia.
+
+- **Tesla** — Senior AI Systems Manager, Supply Chain
 
 \`Differentiators: Gartner Cool Vendor | $5B Scale | Global (6 countries) | CS + MBA 4.0 | Build Club (2,000+ members)\`
 
@@ -166,7 +168,7 @@ teams: Small and focused. One-on-one depth over broad groups.
 
 ---
 
-# Last updated: March 2026
+# Last updated: November 2026
 # This document intentionally excludes personal, financial,
 # and private psychological information.`}
         </pre>
