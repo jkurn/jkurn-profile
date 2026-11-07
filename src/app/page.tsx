@@ -322,20 +322,20 @@ interface Product {
 
 const PRODUCTS: Product[] = [
   { name: 'Airworthy.ai', url: 'https://airworthy.ai', description: 'Real-time safety monitoring and risk inspection for enterprise AI systems.', type: 'product' },
-  { name: 'Build Corporate Branding', url: 'https://buildcorporatebranding.com', description: 'Behavioral branding framework that teaches companies to influence customer decisions using neuroscience.', type: 'product' },
   { name: 'Build on Claw', url: 'https://buildonclaw.com', description: '33 real-world use cases for OpenClaw, the open hardware robotics platform.', type: 'product' },
-  { name: 'Build Personal Branding', url: 'https://buildpersonalbranding.com', description: 'Personal branding assessment and coaching service for professionals building their public presence.', type: 'product' },
-  { name: 'Build PKM', url: 'https://buildpkm.com', description: 'Free 3-minute diagnostic that identifies where your personal knowledge management system breaks down.', type: 'product' },
-  { name: 'Carer Liaison', url: 'https://carerliaison.com', description: 'AI-powered caregiving operating system with six intelligent agents for health monitoring and adaptive planning.', type: 'product' },
-  { name: 'Claude Code Studio', url: 'https://claudecode.studio', description: 'Structured learning platform for mastering Claude Code through skill assessment and weekly challenges.', type: 'product' },
-  { name: 'Strator AI', url: 'https://strator-ai.com', description: 'AI platform that analyzes health insurance claims for fraud, waste, and abuse in the Indonesian market.', type: 'product' },
 ];
 
 const PROJECTS: Product[] = [
   { name: 'AGI Conglomerate', url: 'https://jkurn.github.io/agi-conglomerate-landing/', description: 'AI-native venture studio concept with five interlocking product engines.', type: 'project' },
   { name: 'Brand Style Selector', url: 'https://jkurn.github.io/brand-style-selector/', description: 'Interactive brand identity selector exploring 12 archetypes to define your personal brand.', type: 'project' },
   { name: 'Bridge AI Knowledge', url: 'https://jkurn.github.io/bridgeai-website/', description: 'AI consultancy website for enterprise RAG and agent systems across Canada, MENA, and Indonesia.', type: 'project' },
+  { name: 'Build Corporate Branding', url: 'https://buildcorporatebranding.com', description: 'Behavioral branding framework that teaches companies to influence customer decisions using neuroscience.', type: 'project' },
+  { name: 'Build Personal Branding', url: 'https://buildpersonalbranding.com', description: 'Personal branding assessment and coaching service for professionals building their public presence.', type: 'project' },
+  { name: 'Build PKM', url: 'https://buildpkm.com', description: 'Free 3-minute diagnostic that identifies where your personal knowledge management system breaks down.', type: 'project' },
   { name: 'Build With Cursor', url: 'https://buildwithcursor.com/', description: "Indonesia's largest AI hackathon inviting developers to build and ship AI-powered projects using Cursor.", type: 'project' },
+  { name: 'Carer Liaison', url: 'https://carerliaison.com', description: 'AI-powered caregiving operating system with six intelligent agents for health monitoring and adaptive planning.', type: 'project' },
+  { name: 'Claude Code Studio', url: 'https://claudecode.studio', description: 'Structured learning platform for mastering Claude Code through skill assessment and weekly challenges.', type: 'project' },
+  { name: 'Strator AI', url: 'https://strator-ai.com', description: 'AI platform that analyzes health insurance claims for fraud, waste, and abuse in the Indonesian market.', type: 'project' },
 ];
 
 // ─── BOOT SEQUENCE ──────────────────────────────────────────────
