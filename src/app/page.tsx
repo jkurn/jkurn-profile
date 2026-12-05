@@ -25,7 +25,7 @@ const CHARACTER = {
   title: 'The Shaper',
   subclass: 'AI Agent Builder-Strategist',
   badge: 'Responsible AI Leader',
-  level: 32,
+  level: 33,
   xp: { current: 9800000, next: 12000000 },
   bio: 'AI strategist and builder. Turns complex problems into systems, frameworks, and shipped products. Based in Fremont, CA (Bay Area) — six countries called home.',
 };
